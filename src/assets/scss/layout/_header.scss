@@ -1,0 +1,84 @@
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: $header-sticky-bg;
+    box-shadow: 0 1px 5px 3px rgba(0,0,0,0.1);
+    transition: $transition-medium;
+    div {
+        box-sizing: border-box;
+        position: absolute;
+        top: -50px;
+        left: 50%;
+        z-index: 2;
+        width: 140px;
+        height: 140px;
+        transform: translateX(-70px);
+        border: 5px solid #efbc7f;
+        box-shadow: 0 5px 4px -1px rgba(0,0,0,0.15);
+        padding: 3.4em 0 0;
+        transition: $transition-medium;
+        background: linear-gradient(360deg, #f5d8b1, #efbb7f);
+        border-radius: 50% 50%;
+        text-align: center;
+        font-family: $headers;
+        font-size: 1.2em;
+        text-shadow: 0 1px 1px rgba(255,255,255,0.8);
+        span {
+            display: block;
+            color: $logo-title;
+            transform: translateY(-20px);
+            font-size: 1.5em;
+            line-height: 1.5em;
+            transition: $transition-medium;
+        }
+        p {
+            display: none;
+            box-sizing: border-box;
+            font-size: 0.9em;
+            font-weight: 500;
+            margin: 0;
+            padding: 0;
+            transform: skew(10deg, -10deg) translate(-95px, -110px);
+            position: absolute;
+            width: 240px;
+            left: 50%;
+        }
+    }
+    &.sticky {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 100;
+        width: 100%;
+        background: $header-sticky-bg;
+        box-shadow: 0 1px 5px 3px rgba(0,0,0,0.1);
+        transition: $transition-medium;
+        div {
+            background: linear-gradient(360deg, #f5d8b1, #efbb7f);
+            text-align: center;
+            z-index: 2;
+            font-family: $headers;
+            font-size: 1.2em;
+            text-shadow: 0 1px 1px rgba(255,255,255,0.8);
+            width: 140px;
+            height: 140px;
+            top: -50px;
+            transform: translateX(-70px);
+            border: 5px solid #efbc7f;
+            box-shadow: 0 5px 4px -1px rgba(0,0,0,0.15);
+            span {
+                display: block;
+                color: $logo-title;
+                transform: translateY(-8px);
+                font-size: 1.5em;
+                line-height: 1.5em;
+                transition: $transition-medium;
+            }
+            p {
+                display: none;
+            }
+        }
+    }
+}

@@ -1,0 +1,61 @@
+<footer>
+    <p>Copyright &copy; 2023 derekbest.com</p>
+    <p class="serial">Z7<strong>208946</strong></p>
+</footer>
+</div>
+<script src="/assets/js/parallaxScroll.js"></script> 
+<script>
+  window.addEventListener('scroll', function() {
+        var header = document.querySelector('header');
+        var scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+        if (scrollTop > 0) {
+            header.classList.add('sticky');
+        } else {
+            header.classList.remove('sticky');
+        }
+  });
+
+    $(document).ready(function () {
+        $('body').qpScroll({
+            imagesFolder: "assets/img/parallax",
+            imagesArray: ["wood-bg.jpg"],
+            firstSpeed: 12, //first image scrolls 12 times slower than the page.
+            neighbourRatio: 1.1, //each image scrolls 1.1 times (or 10%) faster than the image before it
+            offset: 0 //in pixels, how much should each image cover the one before it.
+        });
+    });
+    
+    // Function to scroll to the top of the page
+    function scrollToTop() {
+      if (document.documentElement.scrollTop || document.body.scrollTop) {
+        // For modern browsers
+        window.scrollTo({
+          top: 0,
+          behavior: 'smooth' // Smooth scrolling behavior
+        });
+      } else {
+        // For older browsers
+        document.body.scrollTop = 0;
+      }
+    }
+
+    // Show or hide the "back to top" button based on scroll position
+    function toggleBackToTop() {
+      var backToTopButton = document.getElementById('backToTop');
+      if (document.documentElement.scrollTop > 200 || document.body.scrollTop > 200) {
+        //backToTopButton.style.display = 'block';
+        backToTopButton.classList.add('show');
+      } else {
+        //backToTopButton.style.display = 'none';
+        backToTopButton.classList.remove('show');
+      }
+    }
+
+    // Attach event listener to the scroll event
+    window.addEventListener('scroll', toggleBackToTop);
+
+    // Attach event listener to the "back to top" button
+    var backToTopButton = document.getElementById('backToTop');
+    backToTopButton.addEventListener('click', scrollToTop);
+</script>

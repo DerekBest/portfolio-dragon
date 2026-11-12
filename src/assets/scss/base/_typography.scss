@@ -1,0 +1,52 @@
+@font-face {
+  font-family: "Strato-Linked";
+  src: url("/assets/fonts/Strato-linked.otf");
+}
+@font-face {
+  font-family: "Strato-Unlinked";
+  src: url("/assets/fonts/Strato-unlinked.otf");
+}
+body {
+  font-size: 125%;
+  font-family: $body-text;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: $dark;
+}
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: $body-text;
+  font-weight: 300;
+}
+body p {
+  line-height: 1.375em;
+  font-weight: 400;
+}
+h1 {
+  font-size: 2em;
+  line-height: 1.25em;
+  font-family: $headers;
+  font-weight: 100;
+  margin: 1em 0;
+  padding: 0;
+  color: $header-color;
+  & + p {
+    font-size: 1.5em;
+  }
+}
+h2 {
+  font-size: 1.625em;
+  line-height: 1.15384615em;
+}
+h3 {
+  font-size: 1.375em;
+  line-height: 1.13636364em;
+}
